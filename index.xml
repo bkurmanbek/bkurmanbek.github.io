@@ -6,17 +6,17 @@
       version="2.0">
 <channel>
 <title>Bakytzhan Kurmanbek</title>
-<link>https://bkurmanbek.github.io/index.html</link>
+<link>https://bkurmanbek.github.io/</link>
 <atom:link href="https://bkurmanbek.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>Personal blog of Bakytzhan Kurmanbek on AI, machine learning and maths.</description>
 <image>
 <url>https://bkurmanbek.github.io/images/og-card.png</url>
 <title>Bakytzhan Kurmanbek</title>
-<link>https://bkurmanbek.github.io/index.html</link>
+<link>https://bkurmanbek.github.io/</link>
 <height>76</height>
 <width>144</width>
 </image>
-<generator>quarto-1.2.335</generator>
-<lastBuildDate>Mon, 07 Dec 2026 10:40:09 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Mon, 07 Dec 2026 10:42:04 GMT</lastBuildDate>
 </channel>
 </rss>
