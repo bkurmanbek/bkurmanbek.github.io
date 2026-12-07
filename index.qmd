@@ -1,0 +1,28 @@
+---
+pagetitle: "Bakytzhan Kurmanbek"
+html-math-method: plain        # no maths on Home; KaTeX loads on Papers and posts only
+description-meta: "Personal blog of Bakytzhan Kurmanbek on AI, machine learning and maths."
+open-graph:
+  description: "Personal blog of Bakytzhan Kurmanbek on AI, machine learning and maths."
+listing:
+  - id: writing
+    contents: posts
+    sort: "date desc"
+    template: theme/home-writing.ejs
+    feed: true
+    date-format: "MMM D, YYYY"
+  - id: selected
+    contents: papers.yml
+    template: theme/home-selected.ejs
+---
+
+```{=html}
+<p class="intro">I'm Bakytzhan, an AI/ML engineer and mathematician. I'm interested in LLM training, speech models and agents,
+and always curious how modern AI is shaping the world. Happy to collaborate and discuss new ideas.</p>
+```
+
+::: {#writing}
+:::
+
+::: {#selected}
+:::

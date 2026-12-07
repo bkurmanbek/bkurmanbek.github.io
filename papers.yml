@@ -1,0 +1,168 @@
+# Your papers, newest first. Edit this file and re-render; papers.qmd shows it.
+# Fields: title, authors (your name is set in bold), venue ("Journal 12(3), pages" or "arXiv preprint ..."), year,
+# doi and/or arxiv, selected: true (shows on Home),
+# abstract (verbatim; $...$ is maths), source (where the abstract text comes from).
+# Checked against Google Scholar, OpenAlex, Crossref, arXiv and Semantic Scholar on 2026-12-07.
+
+- title: "Deep Learning Approaches for Autoregressive Fracture Network Path Prediction: A Comprehensive Study on the Teapot Dome Dataset"
+  authors: ["Bakytzhan Kurmanbek", "Timur Merembayev", "Perizat Omarova", "Yerlan Amanbek"]
+  venue: "IEEE Access 14, 168549–168562"
+  year: 2026
+  doi: "10.1109/ACCESS.2026.3747842"
+  selected: true
+  source: "IEEE (via Semantic Scholar)"
+  abstract: >-
+    Accurate prediction of subsurface fracture networks is required for reservoir characterization, hydrocarbon
+    recovery, and geologic carbon sequestration. Traditional discrete fracture network models rely on statistical
+    distributions and may not capture spatial correlations and geometric complexity in natural systems. This work
+    investigates autoregressive deep learning methods for fracture-path prediction using the Teapot Dome dataset
+    from Naval Petroleum Reserve No. 3 (Wyoming, USA). Four neural network architectures are evaluated: a
+    bidirectional LSTM with a multi-head attention mechanism; a Transformer-Graph Attention Network hybrid; an LSTM
+    with explicit stopping prediction; and a CNN-GRU architecture with Mixture Density Network (MDN) outputs. The
+    preprocessing pipeline extracts geometric features including segment angles, lengths, and curvatures.
+    Experiments on 5500 training points and 625 test points show the Transformer-GAT hybrid model achieves a mean
+    Hausdorff distance of 165.51 m. A paired Wilcoxon test on the same $N=111$ test fractures confirms that this
+    spatial error is lower than that of CNN-GRU-MDN (650.72 m, Holm-adjusted $p\lt 10^{-17}$). The CNN-GRU-MDN model
+    attains a KL divergence of 0.145. The Transformer-GAT architecture improves point-level geometric accuracy
+    through sequence self-attention on the target-trace history, while the mixture density formulation captures the
+    multimodal nature of fracture propagation. Unweighted BCE left the LSTM stopping head silent at $\eta =0.5$
+    (precision = recall $=F_{1}=0$; $110/111$ traces overshot by more than five points). Retraining with Focal Loss
+    ($\gamma =2$, $\alpha =0.75$) recovered termination (recall = 1, $F_{1}=0.40$) and reduced late overshoot to
+    $1/111$. Evaluation using Hausdorff distance, path-similarity metrics, and distributional analyses provides
+    benchmarks for data-driven fracture-network modeling. Deep learning complements traditional geomechanical
+    approaches for subsurface fracture characterization, with applications in reservoir simulation, drilling
+    optimization, and geothermal energy.
+
+- title: "Explicit inverse of symmetric, tridiagonal near Toeplitz matrices with strictly diagonally dominant Toeplitz part"
+  authors: ["Bakytzhan Kurmanbek", "Yogi A. Erlangga", "Yerlan Amanbek"]
+  venue: "Special Matrices 13(1), 20240032"
+  year: 2025
+  doi: "10.1515/spma-2024-0032"
+  selected: true
+  arxiv: "2406.01035"
+  source: "De Gruyter (via Crossref)"
+  abstract: >-
+    Let ${T}_{n}={\rm{tridiag}}(-1,b,-1)$, an $n\times n$ symmetric, strictly diagonally dominant tridiagonal matrix
+    ($| b| \gt 2$). This article investigates tridiagonal near-Toeplitz matrices ${\widetilde{T}}_{n}:=
+    [{\widetilde{t}}_{i,j}]$, obtained by perturbing the $(1,1)$ and $(n,n)$ entry of ${T}_{n}$. Let
+    ${\widetilde{t}}_{1,1}={\widetilde{t}}_{n,n}=\widetilde{b}\ne b$. We derive exact inverses of
+    ${\widetilde{T}}_{n}$. Furthermore, we demonstrate that these results hold even when $| \widetilde{b}| \lt 1$.
+    Additionally, we establish upper bounds for the infinite norms of the inverse matrices. The row sums and traces
+    of the inverse provide insight into the matrix’s spectral properties and play a key role in understanding the
+    convergence of fixed-point iterations. These metrics allow us to derive tighter bounds on the infinite norms and
+    improve computational efficiency. Numerical results for Fisher’s problem demonstrate that the derived bounds
+    closely match the actual infinite norms, particularly for $b\gt 2$ with $\widetilde{b}\le 1$ and $b\lt -2$ with
+    $\widetilde{b}\ge -1$. For other cases, further refinement of the bounds is possible. Our results contribute to
+    improving the convergence rates of fixed-point iterations and reducing the computation time for matrix
+    inversion.
+
+- title: "Explicit inverse of symmetric, tridiagonal near Toeplitz matrices Part II: with weakly diagonally dominant Toeplitz"
+  authors: ["Bakytzhan Kurmanbek", "Yogi A. Erlangga", "Yerlan Amanbek"]
+  venue: "arXiv preprint 2407.07654"
+  year: 2024
+  arxiv: "2407.07654"
+  source: "arXiv"
+  abstract: >-
+    In this paper, we provide explicit formulas for the exact inverses of the symmetric tridiagonal near-Toeplitz
+    matrices characterized by weak diagonal dominance in the Toeplitz part. Furthermore, these findings extend to
+    scenarios where the corners of the near Toeplitz matrices lack diagonal dominance ($|\widetilde{b}| < 1$).
+    Additionally, we compute the row sums and traces of the inverse matrices, thereby deriving upper bounds for
+    their infinite norms. To demonstrate the practical applicability of our theoretical results, we present
+    numerical examples addressing numerical solution of the Fisher problem using the fixed point method. Our
+    findings reveal that the convergence rates of fixed-point iterations closely align with the expected rates, and
+    there is minimal disparity between the upper bounds and the infinite norm of the inverse matrix. Specifically,
+    this observation holds true for $|b| = 2$ with $|\widetilde{b}| \geq 1$. In other cases, there exists potential
+    to enhance the obtained upper bounds.
+
+- title: "Prediction of natural fracture network patterns using feature engineering and machine learning approaches"
+  authors: ["Bakytzhan Kurmanbek", "Timur Merembayev", "Yerlan Amanbek"]
+  venue: "Computational Energy Science 1(4), 167–174"
+  year: 2024
+  doi: "10.46690/compes.2024.04.02"
+  source: "OpenAlex"
+  abstract: >-
+    In this paper, we present a study of machine learning algorithms for predicting patterns of natural fracture
+    network. The dataset used originates from the Teapot Dome field, USA. Initially, fracture azimuths were
+    categorized into eight classes, each representing a 45-degree segment. Various machine learning models were then
+    employed, ranging from traditional boosting algorithms to more recent approaches to predict the fracture
+    classes. The K-Nearest Neighbors (KNN) algorithm was used to produce the best initial results with an accuracy
+    of approximately 70%. After applying data augmentation techniques, we improved the model performance, achieving
+    an accuracy of 88%. In addition, with feature engineering, we achieve 98%. This work highlights the potential of
+    machine learning models in predicting fracture paths, contributing to the broader application of ML in the
+    geomechanical model.
+
+- title: "Multivariate super-resolution without separation"
+  authors: ["Bakytzhan Kurmanbek", "Elina Robeva"]
+  venue: "Information and Inference: A Journal of the IMA 12(3), 1938–1963"
+  year: 2023
+  doi: "10.1093/imaiai/iaad024"
+  selected: true
+  arxiv: "2210.09979"
+  source: "arXiv"
+  abstract: >-
+    In this paper we study the high-dimensional super-resolution imaging problem. Here we are given an image of a
+    number of point sources of light whose locations and intensities are unknown. The image is pixelized and is
+    blurred by a known point-spread function arising from the imaging device. We encode the unknown point sources
+    and their intensities via a nonnegative measure and we propose a convex optimization program to find it.
+    Assuming the device's point-spread function is component-wise decomposable, we show that the optimal solution is
+    the true measure in the noiseless case, and it approximates the true measure well in the noisy case with respect
+    to the generalized Wasserstein distance. Our main assumption is that the components of the point-spread function
+    form a Tchebychev system ($T$-system) in the noiseless case and a $T^*$-system in the noisy case, mild
+    conditions that are satisfied by Gaussian point-spread functions. Our work is a generalization to all dimensions
+    of the work (Eftekhari, Bendory, & Tang, 2021) where the same analysis is carried out in 2 dimensions. We
+    resolve an open problem posed in (Schiebinger, Robeva, & Recht, 2018) in the case when the point-spread function
+    decomposes.
+
+- title: "A proof of Anđelić-Fonseca conjectures on the determinant of some Toeplitz matrices and their generalization"
+  authors: ["Bakytzhan Kurmanbek", "Yerlan Amanbek", "Yogi A. Erlangga"]
+  venue: "Linear and Multilinear Algebra 70(8), 1563–1570"
+  year: 2022
+  doi: "10.1080/03081087.2020.1765959"
+  arxiv: "2004.01186"
+  source: "OpenAlex"
+  abstract: >-
+    In this work, we present and prove the explicit formula for the determinant of a class of n×n nonsymmetric
+    Toeplitz matrices. Setting up one of the nonzero subdiagonals to zero results in special pentadiagonal Toeplitz
+    matrices, whose determinant formulas are conjectured by Anđelić and Fonseca in Anđelić [Some determinantal
+    considerations for pentadiagonal matrices. Linear Multilinear Algebra. 2020. DOI:10.1080/03081087.2019.1708845].
+    By using the explicit formula with this setting, the conjectures are therefore proved.
+
+- title: "Inverse properties of a class of seven-diagonal (near) Toeplitz matrices"
+  authors: ["Bakytzhan Kurmanbek", "Yogi A. Erlangga", "Yerlan Amanbek"]
+  venue: "Special Matrices 10(1), 67–86"
+  year: 2022
+  doi: "10.1515/spma-2021-0148"
+  arxiv: "2103.09868"
+  source: "De Gruyter (via Crossref)"
+  abstract: >-
+    This paper presents the explicit inverse of a class of seven-diagonal (near) Toeplitz matrices, which arises in
+    the numerical solutions of nonlinear fourth-order differential equation with a finite difference method. A
+    non-recurrence explicit inverse formula is derived using the Sherman-Morrison formula. Related to the
+    fixed-point iteration used to solve the differential equation, we show the positivity of the inverse matrix and
+    construct an upper bound for the norms of the inverse matrix, which can be used to predict the convergence of
+    the method.
+
+- title: "Explicit inverse of near Toeplitz pentadiagonal matrices related to higher order difference operators"
+  authors: ["Bakytzhan Kurmanbek", "Yogi A. Erlangga", "Yerlan Amanbek"]
+  venue: "Results in Applied Mathematics 11, 100164"
+  year: 2021
+  doi: "10.1016/j.rinam.2021.100164"
+  arxiv: "2104.02280"
+  source: "OpenAlex"
+  abstract: >-
+    This paper analyzes the inverse of near Toeplitz pentadiagonal matrices, arising from a finite-difference
+    approximation to the fourth-order nonlinear beam equation. Explicit non-recursive inverse matrix formulas and
+    bounds of norms of the inverse matrix are derived for the clamped–free and clamped–clamped boundary conditions.
+    The bound of norms is then used to construct a convergence bound for the fixed-point iteration of the form
+    u=f(u) for solving the nonlinear equation. Numerical computations presented in this paper confirm the
+    theoretical results.
+
+- title: "Explicit determinantal formula for a class of banded matrices"
+  authors: ["Yerlan Amanbek", "Zhibin Du", "Yogi A. Erlangga", "Carlos M. da Fonseca", "Bakytzhan Kurmanbek", "António Pereira"]
+  venue: "Open Mathematics 18(1), 1227–1229"
+  year: 2020
+  doi: "10.1515/math-2020-0100"
+  source: "De Gruyter (via Crossref)"
+  abstract: >-
+    In this short note, we provide a brief proof for a recent determinantal formula involving a particular family of
+    banded matrices.

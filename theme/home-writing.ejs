@@ -1,0 +1,5 @@
+<% if (items.length > 0) { %>
+```{=html}
+<h3 class="sec">Writing</h3><ul class="sel writing"><% for (const item of items) { %><li <%= metadataAttrs(item) %>><span class="y"><%- item.date %></span><span><a href="<%- item.path %>"><%= item.title %></a><% if (item.description) { %><span class="v"><%= item.description %></span><% } %></span></li><% } %></ul>
+```
+<% } %>

@@ -1,0 +1,10 @@
+<%
+const ME = "Bakytzhan Kurmanbek";
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
+const venueParts = (v) => { v = String(v); const m = v.match(/^(.*?)\s+(\d+)(?:\((\d+)\))?(?:,\s*(.+))?$/);
+  if (!m || v.startsWith("arXiv")) return [v, null, null, null]; return [m[1], m[2], m[3] || null, m[4] || null]; };
+const sel = items.filter((p) => p.selected);
+%>
+```{=html}
+<h3 class="sec">Selected papers</h3><ul class="sel"><%= sel.map((p) => '<li><span class="y">' + p.year + '</span><span><a href="/papers.html">' + esc(p.title) + '</a><span class="v">' + esc(venueParts(p.venue)[0]) + '</span></span></li>').join("") %></ul><a class="more" href="/papers.html">All <%- items.length %> papers →</a>
+```

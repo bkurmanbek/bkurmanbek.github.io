@@ -1,0 +1,20 @@
+---
+pagetitle: "Papers · Bakytzhan Kurmanbek"
+include-in-header:
+  - theme/head.html
+  - theme/katex-papers.html
+listing:
+  id: papers
+  contents: papers.yml
+  template: theme/paper-list.ejs
+---
+
+```{=html}
+<h2 class="page">Papers</h2>
+<p class="lede">Research in matrix analysis (explicit inverses of banded Toeplitz-type matrices), inverse problems and super-resolution,
+and machine learning for fracture networks.</p>
+<p class="ids"><a href="https://scholar.google.com/citations?user=TURivtcAAAAJ&hl=en">Google Scholar</a> &nbsp;·&nbsp; <a href="https://orcid.org/0000-0002-7651-2702">ORCID</a></p>
+```
+
+::: {#papers}
+:::

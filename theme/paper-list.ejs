@@ -1,0 +1,30 @@
+<%
+const ME = "Bakytzhan Kurmanbek";
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
+const venueParts = (v) => { v = String(v); const m = v.match(/^(.*?)\s+(\d+)(?:\((\d+)\))?(?:,\s*(.+))?$/);
+  if (!m || v.startsWith("arXiv")) return [v, null, null, null]; return [m[1], m[2], m[3] || null, m[4] || null]; };
+const venueHtml = (p) => { const [j, vol, no, pg] = venueParts(p.venue);
+  if (vol === null) return "<i>" + esc(j) + "</i>";
+  let s = "<i>" + esc(j) + "</i> <b>" + vol + "</b>"; if (no) s += "(" + no + ")"; if (pg) s += ", " + esc(pg); return s; };
+const bibtex = (p) => { const [j, vol, no, pg] = venueParts(p.venue);
+  const first = String(p.title).split(/\s+/)[0].toLowerCase().replace(/[^a-z]/g, "");
+  const key = (p.authors[0] === ME ? "kurmanbek" : p.authors[0].split(" ").pop().toLowerCase()) + p.year + first;
+  const au = p.authors.join(" and "); let f, kind;
+  if (vol === null) { f = [["author", au], ["title", p.title], ["year", p.year], ["eprint", p.arxiv || ""], ["archivePrefix", "arXiv"]]; kind = "misc"; }
+  else { f = [["author", au], ["title", p.title], ["journal", j], ["volume", vol]];
+    if (no) f.push(["number", no]); if (pg) f.push(["pages", pg.replace(/–/g, "--")]); f.push(["year", p.year]); if (p.doi) f.push(["doi", p.doi]); kind = "article"; }
+  return "@" + kind + "{" + key + ",\n" + f.map(([k, v]) => "  " + k.padEnd(8) + "= {" + v + "}").join(",\n") + "\n}"; };
+const entry = (p, n) => { const au = p.authors.map((a) => a === ME ? '<span class="me">' + esc(a) + "</span>" : esc(a)).join(", ");
+  const links = []; if (p.doi) links.push('<a href="https://doi.org/' + p.doi + '">doi</a>'); if (p.arxiv) links.push('<a href="https://arxiv.org/abs/' + p.arxiv + '">arXiv</a>');
+  const ab = esc(String(p.abstract || "").trim()).replace(/\n/g, " "); const uid = "p" + n;
+  return '<li class="pub" value="' + n + '">\n  <div class="pt">' + esc(p.title) + '</div>\n  <div class="pa">' + au + '</div>\n  <div class="pv">' + venueHtml(p) + ", " + p.year + '.</div>\n'
+    + '  <div class="pl">' + links.join(" ") + ' <button data-t="' + uid + '-a">abstract</button> <button data-t="' + uid + '-b">bibtex</button></div>\n'
+    + '  <div class="drawer" id="' + uid + '-a"><p>' + ab + '</p></div>\n'
+    + '  <div class="drawer bib" id="' + uid + '-b"><pre>' + esc(bibtex(p)) + '</pre><button class="copy">copy</button></div>\n</li>'; };
+const journals = items.filter((p) => !String(p.venue).startsWith("arXiv"));
+const preprints = items.filter((p) => String(p.venue).startsWith("arXiv"));
+%>
+```{=html}
+<h3 class="sec">Journal articles</h3><ol class="pubs"><%= journals.map((p, i) => entry(p, "J" + (journals.length - i))).join("") %></ol>
+<% if (preprints.length) { %><h3 class="sec">Preprints</h3><ol class="pubs"><%= preprints.map((p, i) => entry(p, "P" + (preprints.length - i))).join("") %></ol><% } %>
+```

@@ -1,0 +1,8 @@
+<footer class="site-foot">© 2026 Bakytzhan Kurmanbek</footer>
+<script>
+document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.t).classList.toggle("open"));
+document.querySelectorAll(".copy").forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent="copied";setTimeout(()=>b.textContent="copy",1200)});
+(function(){const btn=document.querySelector(".side .theme");if(!btn)return;
+function sync(){btn.textContent=document.documentElement.dataset.theme==="dark"?"◑ Light mode":"◐ Dark mode"}
+btn.onclick=()=>{const h=document.documentElement;h.dataset.theme=h.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("theme",h.dataset.theme)}catch(e){}sync()};sync();})();
+</script>

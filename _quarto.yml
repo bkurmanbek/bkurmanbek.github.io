@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - fonts/
+    - images/
+
+website:
+  title: "Bakytzhan Kurmanbek"
+  description: "Personal blog of Bakytzhan Kurmanbek on AI, machine learning and maths."
+  site-url: https://bkurmanbek.github.io
+  repo-url: https://github.com/bkurmanbek/bkurmanbek.github.io
+  favicon: favicon.svg
+  image: images/og-card.png        # the preview card for links (1200 x 630)
+  open-graph:
+    image: images/og-card.png
+  twitter-card:
+    image: images/og-card.png
+    card-style: summary_large_image
+  search: false
+
+# The look (approved 2026-12-07): a left sidebar (theme/sidebar.html) on every page, light/dark set in <head>
+# (theme/head.html), the footer and small scripts at the end (theme/site-end.html), all styling in styles.css.
+format:
+  html:
+    theme: default
+    css: styles.css
+    page-layout: custom
+    include-in-header: theme/head.html
+    include-before-body: theme/sidebar.html
+    include-after-body: theme/site-end.html
+    highlight-style: theme/code-light.theme      # dark-mode code colours are in styles.css
+    html-math-method: katex
+    canonical-url: true      # needs Quarto >= 1.3; 1.2.335 ignores it, the GitHub Action uses the latest
+    toc: false
+    code-copy: true
+    code-overflow: scroll
+    fig-align: center
+    title-block-banner: false
+
+execute:
+  freeze: auto

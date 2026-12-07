@@ -1,0 +1,16 @@
+---
+pagetitle: "About · Bakytzhan Kurmanbek"
+---
+
+```{=html}
+<h2 class="page">About</h2><div class="about">
+<p>I'm Bakytzhan Kurmanbek, an AI/ML engineer and mathematician. I work on applied machine
+learning: evaluating and running language models, tools and memory for AI assistants, and speech recognition,
+including Kazakh.</p>
+<p>My background is in mathematics: inverse problems and super-resolution, and the linear algebra of structured
+matrices. I also make short maths and AI explainers on YouTube, on the Betelgeuse Code channel.</p>
+<p>Happy to collaborate and discuss new ideas. LinkedIn is the best place to reach me.</p></div>
+<h3 class="sec">Education</h3><ul class="cv">
+<li><span class="when">2021 – 2023</span><span class="what"><b>MSc in Mathematics</b>, University of British Columbia<span class="sub">Thesis: Super-resolution in imaging problems</span></span></li>
+<li><span class="when">2017 – 2021</span><span class="what"><b>BSc in Mathematics</b> (Honours), Nazarbayev University<span class="sub">Thesis: Inverse properties of high-order difference operators</span></span></li></ul>
+```
